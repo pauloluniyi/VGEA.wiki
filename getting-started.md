@@ -50,6 +50,6 @@ snakemake -d /workingdir/
 
 # Input Files 
 
-As input, VGEA requires the raw sequencing data in fastq format. Particularly, paired-end sequencing is supported, in which case two fastq-files are expected as input.
+As input, VGEA requires the paired-end raw sequencing data in fastq format. 
 
 The location of the reference, primer and adapter fasta files for **shiver** and the reference and gene features files for **quast** can be controlled by adjusting the `config.yaml` in the VGEA working directory.
