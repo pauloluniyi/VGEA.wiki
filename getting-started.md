@@ -8,7 +8,8 @@ VGEA integrates various open-source software packages. In order to avoid install
 # Install conda
 Conda is a cross-platform package management system, as well as an environment manager application. Particularly, conda allows you to install the workflow dependencies into an isolated environment. Before proceeding with Snakemake installation, check if conda is installed and if it is in your PATH. Type in a terminal conda -V, if conda is installed you should see something like the following:
 
-# conda 4.9.2
+conda 4.9.2
+
 If you need to install conda, please refer to the documentation. We recommend to install miniconda3, and make sure that the .bash_profile file includes the path to miniconda3, taking precedence over previous Conda (or Anaconda) installations.
 
 # VGEA
