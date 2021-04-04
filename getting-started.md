@@ -1,6 +1,6 @@
 # Getting started
 
-VGEA uses Snakemake [1], a robust workflow management system written in Python. Snakemake (>= 3.9.0) is now integrated with the Conda package manager, which allows to define the VGEA workflow together with its software dependencies. In order to use this feature, we strongly advise to install Snakemake using Conda. Additionally, we advise to install Python 3.5 or later versions, as required Snakemake versions depend on it.
+VGEA uses Snakemake [1], a robust workflow management system written in Python. Snakemake (>= 3.9.0) is now integrated with the Conda package manager, which allows to define the VGEA workflow together with its software dependencies. In order to use this feature, we strongly advise to install Snakemake using Conda. 
 
 # Installation for UNIX-like operating systems
 VGEA integrates various open-source software packages. In order to avoid installation burdens, as well as overcome incompatibilities due to different software versions, we provide Conda environments for each rule.
@@ -21,7 +21,6 @@ Create a `conda` environment and install the dependencies
 ```
 conda create -n vgea
 conda activate vgea
-conda install -c anaconda python
 conda install -c bioconda bwa
 conda install -c bioconda samtools
 conda install -c bioconda iva
