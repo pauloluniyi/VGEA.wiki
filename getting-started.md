@@ -23,7 +23,8 @@ conda create -n vgea
 conda activate vgea
 conda install -c anaconda python2
 conda install -c anaconda python3
-conda install -c bioconda picard
+conda install -c bioconda bwa
+conda install -c bioconda samtools
 conda install -c bioconda iva
 conda install -c bioconda shiver
 conda install -c bioconda snakemake
@@ -52,4 +53,4 @@ snakemake -d /workingdir/
 
 As input, VGEA requires the paired-end raw sequencing data in fastq format. 
 
-The location of the reference, primer and adapter fasta files for **shiver** and the reference and gene features files for **quast** can be controlled by adjusting the `config.yaml` in the VGEA working directory.
+The location of the human reference genome, the reference, primer and adapter fasta files for shiver and the reference and gene features files for quast can be controlled by adjusting the config.yaml in the VGEA working directory..
