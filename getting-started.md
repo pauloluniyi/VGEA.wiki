@@ -43,9 +43,9 @@ git clone git@github.com:pauloluniyi/VGEA.git
 Run the snakemake pipeline assuming the input fastq files are in `/workingdir/`
 
 ```
-snakemake -d /workingdir/
+snakemake --cores n -d /workingdir/
 ```
-
+n = number of cores
 
 # Input Files 
 
